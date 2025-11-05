@@ -36,7 +36,7 @@ Follow the steps below to run this project locally 👇
 
 bash
 # 1. Clone this repository
-git clone https://github.com/yourusername/wanderlust.git
+git clone https://github.com/komal-Pachouri/WanderLust-Project.git
 
 # 2. Navigate into the project folder
 cd WanderLust Project
